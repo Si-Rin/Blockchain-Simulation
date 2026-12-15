@@ -7,7 +7,7 @@ GENESIS_TIMESTAMP = datetime(2026, 11, 11)
 DIFFICULTY = 3                      # number of leading zeros required in the hash
 
 from src.core.block import Block
-from src.network.transaction import Transaction
+from core.transaction import Transaction
 
 
 class Blockchain:
