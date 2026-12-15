@@ -1,7 +1,7 @@
 import threading
 
 from src.security.crypto import KeyPair
-from src.network.transaction import Transaction
+from core.transaction import Transaction
 
 
 _print_lock = threading.Lock()
